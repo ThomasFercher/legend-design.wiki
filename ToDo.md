@@ -9,6 +9,11 @@
 * Isolates
 * User Activity Tracking (clicks, screentime, etc)
 
+Legend Design WebApp:
+* Fill with Content
+* Create Documentation
+* MarkUp Implementation?
+
 # Platform
 * Picture
 * FilePicker
